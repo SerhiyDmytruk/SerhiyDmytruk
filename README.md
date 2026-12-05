@@ -1,11 +1,11 @@
 ### Hi there 👋 I'm Serhii
 
-Frontend Engineer with 10+ years of commercial experience in **eCommerce development**.  
+Fullstack with 10+ years of commercial Frontend experience in **eCommerce development**.  
 Main background: **Magento 2 frontend**, **Shopify**, custom storefronts, performance optimization, and production delivery.  
-Now focused on growing into a **Frontend-first Fullstack JavaScript Engineer** with **React / Vue / TypeScript / Node.js**.
+Now focused on growing into a **Fullstack Engineer** with **Laravel / React / Vue / TypeScript / Node.js**.
 
-- 🔭 Currently working with: **Magento 2, Shopify, Alpine.js, Tailwind, React integrations**
-- 🌱 Currently learning deeper: **Node.js, Nest.js, PostgreSQL, system design, algorithms**
+- 🔭 Currently working with: **Laravel, React integrations**
+- 🌱 Currently learning deeper: **Laravel, Node.js, Nest.js, PostgreSQL, system design, algorithms**
 - 🧪 Interested in: **testing, performance, DX, CI/CD**
 - 💬 Strong in: **eCommerce UI, frontend architecture, audits, optimization, client communication**
 
@@ -28,7 +28,7 @@ Now focused on growing into a **Frontend-first Fullstack JavaScript Engineer** w
 ### Focus Areas
 
 - Modern frontend development for **eCommerce**
-- Transitioning into **Fullstack JavaScript**
+- Transitioning into **Fullstack**
 - Building practical projects with **React / Vue / Node.js**
 - Improving in **algorithms, browser internals, and backend fundamentals**
 
